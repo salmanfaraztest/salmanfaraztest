@@ -1,16 +1,46 @@
 ## Hi there 👋
 
-<!--
-**salmanfaraztest/salmanfaraztest** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Salman Faraz
 
-Here are some ideas to get you started:
+### Aspiring QA Engineer | Software Testing
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an aspiring QA Engineer with hands-on practical experience in Software Testing through an E-commerce Web Application testing project.
+
+### About Me
+
+- Practicing Manual Software Testing.
+- Hands-on experience in Functional Testing and Test Case Design.
+- Performed API Testing using Postman.
+- Performed Database Testing using SQL and MySQL.
+- Prepared Bug Reports and Requirement Traceability Matrix (RTM).
+- Currently learning Selenium WebDriver Automation.
+
+### Technical Skills
+
+**Testing:** Manual Testing, Functional Testing, Regression Testing, Retesting
+
+**API Testing:** Postman, REST API Testing
+
+**Database:** SQL, MySQL
+
+**Automation:** Selenium WebDriver (Currently Learning)
+
+**Documentation:** Test Cases, Bug Reports, RTM
+
+### Featured Project
+
+**E-commerce Web Application – Software Testing Portfolio**
+
+Practical testing project covering:
+
+- Functional Testing
+- API Testing
+- Database Testing
+- Defect Reporting
+- Requirement Traceability Matrix
+
+[View My Software Testing Portfolio](https://github.com/salmanfaraztest/Software-Testing-Portfolio)
+
+### Connect With Me
+
+GitHub: https://github.com/salmanfaraztest
