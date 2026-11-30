@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi, I'm Salman Faraz
 
 ### Aspiring QA Engineer | Software Testing
