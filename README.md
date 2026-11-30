@@ -4,6 +4,8 @@
 
 I am an aspiring QA Engineer with hands-on practical experience in Software Testing through an E-commerce Web Application testing project.
 
+[View My Software Testing Portfolio](https://github.com/salmanfaraztest/Software-Testing-Portfolio)
+
 ### About Me
 
 - Practicing Manual Software Testing.
